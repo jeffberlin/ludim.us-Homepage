@@ -1,0 +1,21 @@
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  text-align: inherit;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.inter {
+  font-family: 'Inter', sans-serif;
+}
+.space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+.text-right {
+  text-align: right !important;
+}
+.text-left {
+  text-align: left !important;
+}
